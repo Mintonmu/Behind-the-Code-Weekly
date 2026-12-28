@@ -7,6 +7,7 @@
 ## 周刊目录
 
 <!-- archive:start -->
+- [2026-W52 · 5 道编译器测试阅读题](weekly/2026-W52.md)
 - [2026-W51 · 多套一层 concept，`decltype(V)` 会变吗？](weekly/2026-W51.md)
 - [2026-W50 · 同样是「hi」，为什么不是同一种类型？](weekly/2026-W50.md)
 <!-- archive:end -->
